@@ -1,0 +1,12 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#ECEEF3"/>
+  <circle cx="400" cy="405" r="235" fill="#DDE2EA"/>
+  <!-- Slate blue alternate colorway -->
+  <path d="M350 215 C350 165, 450 165, 450 215" stroke="#364A63" stroke-width="20" stroke-linecap="round"/>
+  <rect x="245" y="210" width="310" height="415" rx="64" fill="#465D7A"/>
+  <rect x="262" y="226" width="276" height="383" rx="54" fill="#526B8A"/>
+  <rect x="292" y="340" width="216" height="232" rx="34" fill="#3B5069"/>
+  <line x1="292" y1="365" x2="508" y2="365" stroke="#8BA0BA" stroke-width="5"/>
+  <rect x="442" y="357" width="32" height="16" rx="5" fill="#D8CEBE"/>
+  <path d="M312 292 L488 292" stroke="#8BA0BA" stroke-width="5" stroke-linecap="round"/>
+</svg>

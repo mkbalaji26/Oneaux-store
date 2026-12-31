@@ -1,0 +1,16 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#F1F3F7"/>
+  <circle cx="400" cy="410" r="235" fill="#E5E8EE"/>
+  <!-- Shadow -->
+  <ellipse cx="400" cy="618" rx="115" ry="18" fill="#D0D5DF"/>
+  <!-- Tumbler lid -->
+  <rect x="296" y="198" width="208" height="38" rx="14" fill="#23272F"/>
+  <rect x="316" y="190" width="168" height="14" rx="7" fill="#3A404B"/>
+  <!-- Ceramic tumbler body -->
+  <path d="M300 232 H500 L478 588 C477 604 464 616 448 616 H352 C336 616 323 604 322 588 Z" fill="#EDEBE6"/>
+  <path d="M300 232 H395 L385 616 H352 C336 616 323 604 322 588 Z" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Terracotta accent band -->
+  <path d="M310 470 H490 L484 548 H316 Z" fill="#B56045" opacity="0.88"/>
+  <!-- Rim ring -->
+  <rect x="296" y="228" width="208" height="8" rx="4" fill="#D5D2CA"/>
+</svg>

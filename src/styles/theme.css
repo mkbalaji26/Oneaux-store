@@ -1,0 +1,99 @@
+/* ============================================================================
+ * ONEAUX AI — CLEAN PROFESSIONAL THEME TOKENS
+ * ----------------------------------------------------------------------------
+ * Timeless, balanced palette: crisp white, slate neutrals, deep navy ink,
+ * trustworthy royal blue accent, and a restrained gold nod to the logo.
+ * Edit this file to adjust colors globally anytime.
+ * ========================================================================== */
+
+:root {
+  /* --- Clean Normal Brand Palette --- */
+  --brand-primary: #0f172a;        /* Deep Slate Navy — sharp & timeless */
+  --brand-primary-hover: #1e293b;
+  --brand-primary-soft: #f1f5f9;
+  --brand-primary-fg: #ffffff;
+
+  --brand-accent: #2563eb;         /* Clean Royal Blue — primary interactive accent */
+  --brand-accent-hover: #1d4ed8;
+  --brand-accent-soft: #eff6ff;
+  --brand-accent-fg: #ffffff;
+
+  --brand-brass: #d4a04a;          /* Subtle gold nod to the Oneaux AI logo */
+  --brand-silver: #94a3b8;
+  --brand-silver-light: #e2e8f0;
+
+  /* --- Clean Neutral Surfaces & Text --- */
+  --surface-page: #f8fafc;         /* Crisp off-white */
+  --surface-card: #ffffff;
+  --surface-muted: #f1f5f9;
+  --surface-inverse: #0f172a;
+
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #f8fafc;
+
+  /* --- Semantic Stock Status --- */
+  --status-in-stock-bg: #ecfdf5;
+  --status-in-stock-fg: #047857;
+  --status-in-stock-border: #a7f3d0;
+
+  --status-low-stock-bg: #fffbeb;
+  --status-low-stock-fg: #b45309;
+  --status-low-stock-border: #fde68a;
+
+  --status-out-stock-bg: #fef2f2;
+  --status-out-stock-fg: #b91c1c;
+  --status-out-stock-border: #fecaca;
+
+  --status-sale-bg: #2563eb;
+  --status-sale-fg: #ffffff;
+
+  /* --- Typography --- */
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-plus-jakarta), var(--font-sans);
+
+  /* --- Layout & Radii --- */
+  --container-max: 1320px;
+  --header-height: 74px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+
+  /* --- Natural Subtle Shadows --- */
+  --shadow-xs: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 8px 24px rgba(15, 23, 42, 0.07);
+  --shadow-md: 0 18px 44px rgba(15, 23, 42, 0.12);
+  --shadow-glow-coral: 0 8px 24px rgba(37, 99, 235, 0.28);
+  --shadow-glow-cobalt: 0 8px 24px rgba(15, 23, 42, 0.22);
+  --shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+@theme inline {
+  --color-brand: var(--brand-primary);
+  --color-brand-hover: var(--brand-primary-hover);
+  --color-brand-fg: var(--brand-primary-fg);
+  --color-accent: var(--brand-accent);
+  --color-accent-soft: var(--brand-accent-soft);
+
+  --color-surface: var(--surface-page);
+  --color-card: var(--surface-card);
+  --color-muted: var(--surface-muted);
+  --color-inverse: var(--surface-inverse);
+
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}

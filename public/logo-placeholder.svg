@@ -1,0 +1,6 @@
+<svg width="160" height="40" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="#14181F"/>
+  <circle cx="18" cy="20" r="8" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="18" cy="20" r="2.5" fill="#2B59C3"/>
+  <text x="44" y="26" fill="#14181F" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.03em">Oneaux</text>
+</svg>

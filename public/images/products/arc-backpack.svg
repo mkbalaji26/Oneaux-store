@@ -1,0 +1,19 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#F1F3F7"/>
+  <circle cx="400" cy="410" r="240" fill="#E4E8EF"/>
+  <!-- Top handle -->
+  <path d="M350 215 C350 165, 450 165, 450 215" stroke="#181B20" stroke-width="20" stroke-linecap="round"/>
+  <!-- Main pack body -->
+  <rect x="245" y="210" width="310" height="415" rx="64" fill="#1F242C"/>
+  <rect x="262" y="226" width="276" height="383" rx="54" fill="#272C36"/>
+  <!-- Front vertical seam & zipper -->
+  <rect x="292" y="340" width="216" height="232" rx="34" fill="#1C2027"/>
+  <line x1="292" y1="365" x2="508" y2="365" stroke="#4D5564" stroke-width="5"/>
+  <!-- Subtle accent tab -->
+  <rect x="442" y="357" width="32" height="16" rx="5" fill="#2B59C3"/>
+  <!-- Upper quick pocket -->
+  <path d="M312 292 L488 292" stroke="#4D5564" stroke-width="5" stroke-linecap="round"/>
+  <!-- Side strap hint -->
+  <rect x="225" y="350" width="24" height="190" rx="12" fill="#181B20"/>
+  <rect x="551" y="350" width="24" height="190" rx="12" fill="#181B20"/>
+</svg>
